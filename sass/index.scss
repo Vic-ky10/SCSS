@@ -1,0 +1,35 @@
+@import "Variable";
+body {
+  font-family: $font-family;
+  font-size: large;
+}
+nav {
+  background-color: #444;
+  padding: 5px 10px;
+  a {
+    color: white;
+    text-decoration: none;
+    padding: 8px;
+    font-size: $font-size-sm;
+  }
+}
+p {
+  line-height: 30px;
+  a {
+    text-decoration: none;
+    color: tomato;
+    font-size: $font-size-md;
+  }
+}
+
+h2 {
+  color: $primary-color;
+}
+
+@import "button";
+
+@import "colors";
+
+.colors-sass {
+  margin: 10px;
+}

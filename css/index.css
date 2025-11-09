@@ -1,0 +1,542 @@
+body {
+  font-family: "Roboto";
+  font-size: large;
+}
+
+nav {
+  background-color: #444;
+  padding: 5px 10px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px;
+  font-size: 0.75rem;
+}
+
+p {
+  line-height: 30px;
+}
+p a {
+  text-decoration: none;
+  color: tomato;
+  font-size: 1rem;
+}
+
+h2 {
+  color: lightblue;
+}
+
+.btn {
+  border: none;
+  padding: 8px 20px;
+  border-radius: 5px;
+}
+
+.btn-primary {
+  background-color: blue;
+  color: white;
+}
+
+.btn-success {
+  background-color: green;
+  color: white;
+}
+
+.btn-danger {
+  background-color: red;
+  color: white;
+}
+
+.btn-info {
+  background-color: rgba(69, 62, 62, 0.2);
+}
+
+.text-primary {
+  color: blue;
+}
+
+.bg-primary {
+  background-color: blue;
+}
+.bg-primary:hover {
+  background-color: #000099;
+}
+
+.text-primary-light-1 {
+  color: #3333ff;
+}
+
+.bgprimary-light-1 {
+  background-color: #3333ff;
+}
+
+.text-primary-light-2 {
+  color: #6666ff;
+}
+
+.bgprimary-light-2 {
+  background-color: #6666ff;
+}
+
+.text-primary-light-3 {
+  color: #9999ff;
+}
+
+.bgprimary-light-3 {
+  background-color: #9999ff;
+}
+
+.text-primary-dark-1 {
+  color: #0000cc;
+}
+
+.bgprimary-dark-1 {
+  background-color: rgb(0, 0, 229.5);
+}
+
+.text-primary-dark-2 {
+  color: #000099;
+}
+
+.bgprimary-dark-2 {
+  background-color: #0000cc;
+}
+
+.text-primary-dark-3 {
+  color: #000066;
+}
+
+.bgprimary-dark-3 {
+  background-color: rgb(0, 0, 178.5);
+}
+
+.text-secondary {
+  color: #6c757d;
+}
+
+.bg-secondary {
+  background-color: #6c757d;
+}
+.bg-secondary:hover {
+  background-color: rgb(60.7210300429, 65.7811158798, 70.2789699571);
+}
+
+.text-secondary-light-1 {
+  color: rgb(133.7553648069, 142.4849785408, 150.2446351931);
+}
+
+.bgsecondary-light-1 {
+  background-color: rgb(133.7553648069, 142.4849785408, 150.2446351931);
+}
+
+.text-secondary-light-2 {
+  color: rgb(161.1158798283, 167.8755364807, 173.8841201717);
+}
+
+.bgsecondary-light-2 {
+  background-color: rgb(161.1158798283, 167.8755364807, 173.8841201717);
+}
+
+.text-secondary-light-3 {
+  color: rgb(188.4763948498, 193.2660944206, 197.5236051502);
+}
+
+.bgsecondary-light-3 {
+  background-color: rgb(188.4763948498, 193.2660944206, 197.5236051502);
+}
+
+.text-secondary-dark-1 {
+  color: rgb(84.3605150215, 91.3905579399, 97.6394849785);
+}
+
+.bgsecondary-dark-1 {
+  background-color: rgb(96.1802575107, 104.19527897, 111.3197424893);
+}
+
+.text-secondary-dark-2 {
+  color: rgb(60.7210300429, 65.7811158798, 70.2789699571);
+}
+
+.bgsecondary-dark-2 {
+  background-color: rgb(84.3605150215, 91.3905579399, 97.6394849785);
+}
+
+.text-secondary-dark-3 {
+  color: rgb(37.0815450644, 40.1716738197, 42.9184549356);
+}
+
+.bgsecondary-dark-3 {
+  background-color: rgb(72.5407725322, 78.5858369099, 83.9592274678);
+}
+
+.text-success {
+  color: green;
+}
+
+.bg-success {
+  background-color: green;
+}
+.bg-success:hover {
+  background-color: #001a00;
+}
+
+.text-success-light-1 {
+  color: #00b300;
+}
+
+.bgsuccess-light-1 {
+  background-color: #00b300;
+}
+
+.text-success-light-2 {
+  color: #00e600;
+}
+
+.bgsuccess-light-2 {
+  background-color: #00e600;
+}
+
+.text-success-light-3 {
+  color: #1aff1a;
+}
+
+.bgsuccess-light-3 {
+  background-color: #1aff1a;
+}
+
+.text-success-dark-1 {
+  color: #004d00;
+}
+
+.bgsuccess-dark-1 {
+  background-color: rgb(0, 102.5, 0);
+}
+
+.text-success-dark-2 {
+  color: #001a00;
+}
+
+.bgsuccess-dark-2 {
+  background-color: #004d00;
+}
+
+.text-success-dark-3 {
+  color: black;
+}
+
+.bgsuccess-dark-3 {
+  background-color: rgb(0, 51.5, 0);
+}
+
+.text-info {
+  color: cyan;
+}
+
+.bg-info {
+  background-color: cyan;
+}
+.bg-info:hover {
+  background-color: #009999;
+}
+
+.text-info-light-1 {
+  color: #33ffff;
+}
+
+.bginfo-light-1 {
+  background-color: #33ffff;
+}
+
+.text-info-light-2 {
+  color: #66ffff;
+}
+
+.bginfo-light-2 {
+  background-color: #66ffff;
+}
+
+.text-info-light-3 {
+  color: #99ffff;
+}
+
+.bginfo-light-3 {
+  background-color: #99ffff;
+}
+
+.text-info-dark-1 {
+  color: #00cccc;
+}
+
+.bginfo-dark-1 {
+  background-color: rgb(0, 229.5, 229.5);
+}
+
+.text-info-dark-2 {
+  color: #009999;
+}
+
+.bginfo-dark-2 {
+  background-color: #00cccc;
+}
+
+.text-info-dark-3 {
+  color: #006666;
+}
+
+.bginfo-dark-3 {
+  background-color: rgb(0, 178.5, 178.5);
+}
+
+.text-warning {
+  color: yellow;
+}
+
+.bg-warning {
+  background-color: yellow;
+}
+.bg-warning:hover {
+  background-color: #999900;
+}
+
+.text-warning-light-1 {
+  color: #ffff33;
+}
+
+.bgwarning-light-1 {
+  background-color: #ffff33;
+}
+
+.text-warning-light-2 {
+  color: #ffff66;
+}
+
+.bgwarning-light-2 {
+  background-color: #ffff66;
+}
+
+.text-warning-light-3 {
+  color: #ffff99;
+}
+
+.bgwarning-light-3 {
+  background-color: #ffff99;
+}
+
+.text-warning-dark-1 {
+  color: #cccc00;
+}
+
+.bgwarning-dark-1 {
+  background-color: rgb(229.5, 229.5, 0);
+}
+
+.text-warning-dark-2 {
+  color: #999900;
+}
+
+.bgwarning-dark-2 {
+  background-color: #cccc00;
+}
+
+.text-warning-dark-3 {
+  color: #666600;
+}
+
+.bgwarning-dark-3 {
+  background-color: rgb(178.5, 178.5, 0);
+}
+
+.text-danger {
+  color: red;
+}
+
+.bg-danger {
+  background-color: red;
+}
+.bg-danger:hover {
+  background-color: #990000;
+}
+
+.text-danger-light-1 {
+  color: #ff3333;
+}
+
+.bgdanger-light-1 {
+  background-color: #ff3333;
+}
+
+.text-danger-light-2 {
+  color: #ff6666;
+}
+
+.bgdanger-light-2 {
+  background-color: #ff6666;
+}
+
+.text-danger-light-3 {
+  color: #ff9999;
+}
+
+.bgdanger-light-3 {
+  background-color: #ff9999;
+}
+
+.text-danger-dark-1 {
+  color: #cc0000;
+}
+
+.bgdanger-dark-1 {
+  background-color: rgb(229.5, 0, 0);
+}
+
+.text-danger-dark-2 {
+  color: #990000;
+}
+
+.bgdanger-dark-2 {
+  background-color: #cc0000;
+}
+
+.text-danger-dark-3 {
+  color: #660000;
+}
+
+.bgdanger-dark-3 {
+  background-color: rgb(178.5, 0, 0);
+}
+
+.text-light {
+  color: #f8f9fa;
+}
+
+.bg-light {
+  background-color: #f8f9fa;
+}
+.bg-light:hover {
+  background-color: rgb(188.5, 198, 207.5);
+}
+
+.text-light-light-1 {
+  color: white;
+}
+
+.bglight-light-1 {
+  background-color: white;
+}
+
+.text-light-light-2 {
+  color: white;
+}
+
+.bglight-light-2 {
+  background-color: white;
+}
+
+.text-light-light-3 {
+  color: white;
+}
+
+.bglight-light-3 {
+  background-color: white;
+}
+
+.text-light-dark-1 {
+  color: rgb(218.25, 223.5, 228.75);
+}
+
+.bglight-dark-1 {
+  background-color: rgb(233.125, 236.25, 239.375);
+}
+
+.text-light-dark-2 {
+  color: rgb(188.5, 198, 207.5);
+}
+
+.bglight-dark-2 {
+  background-color: rgb(218.25, 223.5, 228.75);
+}
+
+.text-light-dark-3 {
+  color: rgb(158.75, 172.5, 186.25);
+}
+
+.bglight-dark-3 {
+  background-color: rgb(203.375, 210.75, 218.125);
+}
+
+.text-dark {
+  color: #212529;
+}
+
+.bg-dark {
+  background-color: #212529;
+}
+.bg-dark:hover {
+  background-color: black;
+}
+
+.text-dark-light-1 {
+  color: rgb(55.7432432432, 62.5, 69.2567567568);
+}
+
+.bgdark-light-1 {
+  background-color: rgb(55.7432432432, 62.5, 69.2567567568);
+}
+
+.text-dark-light-2 {
+  color: rgb(78.4864864865, 88, 97.5135135135);
+}
+
+.bgdark-light-2 {
+  background-color: rgb(78.4864864865, 88, 97.5135135135);
+}
+
+.text-dark-light-3 {
+  color: rgb(101.2297297297, 113.5, 125.7702702703);
+}
+
+.bgdark-light-3 {
+  background-color: rgb(101.2297297297, 113.5, 125.7702702703);
+}
+
+.text-dark-dark-1 {
+  color: rgb(10.2567567568, 11.5, 12.7432432432);
+}
+
+.bgdark-dark-1 {
+  background-color: rgb(21.6283783784, 24.25, 26.8716216216);
+}
+
+.text-dark-dark-2 {
+  color: black;
+}
+
+.bgdark-dark-2 {
+  background-color: rgb(10.2567567568, 11.5, 12.7432432432);
+}
+
+.text-dark-dark-3 {
+  color: black;
+}
+
+.bgdark-dark-3 {
+  background-color: black;
+}
+
+.bg-warning {
+  background-color: yellow;
+}
+.bg-warning:hover {
+  background-color: #cccc00;
+}
+
+.text-white {
+  color: white;
+}
+
+.colors-sass {
+  margin: 10px;
+}
+
+/*# sourceMappingURL=index.css.map */

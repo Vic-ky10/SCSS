@@ -1,0 +1,28 @@
+// buttons
+
+$bg-primary-color: blue;
+$btn-success-color: green;
+$btn-danger-color: red;
+$btn-info-color : #453e3e33;
+
+.btn {
+    border:none;
+    padding: 8px 20px;
+    border-radius :5px;
+}
+
+.btn-primary{
+   background-color:  $bg-primary-color;
+   color: white;
+}
+.btn-success{
+   background-color:$btn-success-color  ;
+   color: white;
+}
+.btn-danger{
+   background-color:$btn-danger-color;
+   color: white;
+}
+.btn-info{
+   background-color:$btn-info-color  ;
+}

@@ -1,0 +1,60 @@
+//colors
+$colors: (
+  "primary": blue,
+  "secondary": #6c757d,
+  "success": green,
+  "info": cyan,
+  "warning": yellow,
+  "danger": red,
+  "light": #f8f9fa,
+  "dark": #212529,
+);
+
+@each $key, $val in $colors {
+  // Text color
+  .text-#{$key} {
+    color: $val;
+  }
+
+  // Background color
+  .bg-#{$key} {
+    background-color: $val;
+
+    // Hover version
+    &:hover {
+      background-color: darken($val, 20%);
+    }
+  }
+
+  // for loops for color variations 
+  // for lighten
+  @for $i from 1 through 3 {
+    .text-#{$key}-light-#{$i}{
+      color: lighten($val, $i *10);
+    }
+    .bg#{$key}-light-#{$i}{
+      background-color:lighten($val, $i*10) ;
+    }
+  }
+  // for darken
+    @for $i from 1 through 3 {
+    .text-#{$key}-dark-#{$i}{
+      color: darken($val, $i *10)
+    }
+    .bg#{$key}-dark-#{$i}{
+      background-color:darken($val, $i*5) ;
+    }
+  }
+}
+
+.bg-warning {
+  background-color: yellow;
+
+  &:hover {
+    background-color: darken(yellow, 10%);
+  }
+}
+
+.text-white {
+  color: white;
+}
